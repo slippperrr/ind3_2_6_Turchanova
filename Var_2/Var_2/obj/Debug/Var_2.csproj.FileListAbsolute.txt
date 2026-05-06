@@ -1,0 +1,7 @@
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\prKol_ind3_Turchanova\Var_2\Var_2\bin\Debug\Var_2.exe.config
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\prKol_ind3_Turchanova\Var_2\Var_2\bin\Debug\Var_2.exe
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\prKol_ind3_Turchanova\Var_2\Var_2\bin\Debug\Var_2.pdb
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\prKol_ind3_Turchanova\Var_2\Var_2\obj\Debug\Var_2.csproj.AssemblyReference.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\prKol_ind3_Turchanova\Var_2\Var_2\obj\Debug\Var_2.csproj.CoreCompileInputs.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\prKol_ind3_Turchanova\Var_2\Var_2\obj\Debug\Var_2.exe
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\prKol_ind3_Turchanova\Var_2\Var_2\obj\Debug\Var_2.pdb
